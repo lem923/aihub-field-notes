@@ -1,0 +1,1 @@
+{{ define "main" }}<header class="post-header"><div class="eyebrow">Index</div><h1>{{ .Title }}</h1><p class="meta">按时间浏览所有文章。</p></header>{{ range site.RegularPages.GroupByDate "2006" }}<h2>{{ .Key }}</h2><ul class="post-list">{{ range .Pages }}{{ partial "post-row.html" . }}{{ end }}</ul>{{ end }}{{ end }}

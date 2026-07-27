@@ -1,0 +1,1 @@
+{{ define "main" }}<header class="post-header"><div class="eyebrow">Index</div><h1>{{ .Title }}</h1></header><ul class="term-list">{{ range .Data.Terms.Alphabetical }}<li><a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a> <span class="meta">{{ .Count }}</span></li>{{ end }}</ul>{{ end }}

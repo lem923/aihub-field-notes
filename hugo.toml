@@ -1,0 +1,48 @@
+baseURL = "https://example.invalid/"
+locale = "zh-CN"
+title = "AIHub Field Notes"
+enableRobotsTXT = true
+enableEmoji = true
+summaryLength = 44
+
+[params]
+  description = "关于 AI、法律与长期主义工作流的技术写作。"
+
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
+  author = "AIHub Field Notes"
+  mainSections = ["aihub-lab", "legal-ai", "notes"]
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+
+[outputs]
+  home = ["HTML", "RSS"]
+  section = ["HTML", "RSS"]
+
+[[menu.main]]
+  name = "AIHub Lab"
+  url = "/aihub-lab/"
+  weight = 10
+[[menu.main]]
+  name = "法律 × AI"
+  url = "/legal-ai/"
+  weight = 20
+[[menu.main]]
+  name = "Notes"
+  url = "/notes/"
+  weight = 30
+[[menu.main]]
+  name = "Now"
+  url = "/now/"
+  weight = 40
+[[menu.main]]
+  name = "Archive"
+  url = "/archive/"
+  weight = 50
+[[menu.main]]
+  name = "About"
+  url = "/about/"
+  weight = 60

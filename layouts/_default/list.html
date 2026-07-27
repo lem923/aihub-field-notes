@@ -1,0 +1,1 @@
+{{ define "main" }}<header class="post-header"><div class="eyebrow">{{ .Type }}</div><h1>{{ .Title }}</h1>{{ with .Content }}<div class="content">{{ . }}</div>{{ end }}</header><ul class="post-list">{{ range .Pages }}{{ partial "post-row.html" . }}{{ end }}</ul>{{ end }}
